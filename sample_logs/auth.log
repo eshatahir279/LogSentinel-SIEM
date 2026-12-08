@@ -1,0 +1,23 @@
+Dec  6 11:20:01 prod-bastion-01 sshd[4401]: Accepted publickey for ops_admin from 10.0.10.15 port 54120 ssh2
+Dec  6 11:20:14 prod-bastion-01 sudo: ops_admin : TTY=pts/0 ; PWD=/home/ops_admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  6 11:21:02 prod-bastion-01 sshd[4412]: Failed password for admin from 203.0.113.42 port 49101 ssh2
+Dec  6 11:21:05 prod-bastion-01 sshd[4412]: Failed password for admin from 203.0.113.42 port 49102 ssh2
+Dec  6 11:21:08 prod-bastion-01 sshd[4415]: Failed password for root from 203.0.113.42 port 49103 ssh2
+Dec  6 11:21:11 prod-bastion-01 sshd[4418]: Failed password for invalid user testuser from 203.0.113.42 port 49104 ssh2
+Dec  6 11:21:14 prod-bastion-01 sshd[4420]: Failed password for root from 203.0.113.42 port 49105 ssh2
+Dec  6 11:21:17 prod-bastion-01 sshd[4422]: Failed password for admin from 203.0.113.42 port 49106 ssh2
+Dec  6 11:21:20 prod-bastion-01 sshd[4425]: Failed password for invalid user oracle from 203.0.113.42 port 49107 ssh2
+Dec  6 11:22:01 prod-bastion-01 sshd[4430]: Failed password for deploy from 198.51.100.77 port 51200 ssh2
+Dec  6 11:22:05 prod-bastion-01 sshd[4431]: Failed password for deploy from 198.51.100.77 port 51201 ssh2
+Dec  6 11:22:09 prod-bastion-01 sshd[4432]: Failed password for deploy from 198.51.100.78 port 51202 ssh2
+Dec  6 11:22:13 prod-bastion-01 sshd[4433]: Failed password for deploy from 198.51.100.78 port 51203 ssh2
+Dec  6 11:22:18 prod-bastion-01 sshd[4434]: Failed password for deploy from 198.51.100.77 port 51204 ssh2
+Dec  6 11:23:10 prod-bastion-01 sshd[4450]: Failed password for svc_backup from 192.0.2.88 port 55210 ssh2
+Dec  6 11:23:14 prod-bastion-01 sshd[4452]: Failed password for svc_backup from 192.0.2.88 port 55211 ssh2
+Dec  6 11:23:18 prod-bastion-01 sshd[4454]: Failed password for svc_backup from 192.0.2.88 port 55212 ssh2
+Dec  6 11:23:22 prod-bastion-01 sshd[4456]: Failed password for svc_backup from 192.0.2.88 port 55213 ssh2
+Dec  6 11:23:30 prod-bastion-01 sshd[4458]: Accepted password for svc_backup from 192.0.2.88 port 55214 ssh2
+Dec  6 11:23:45 prod-bastion-01 sudo: svc_backup : 2 incorrect password attempts ; TTY=pts/1 ; PWD=/home/svc_backup ; USER=root ; COMMAND=/usr/bin/id
+Dec  6 11:23:55 prod-bastion-01 sudo: svc_backup : TTY=pts/1 ; PWD=/home/svc_backup ; USER=root ; COMMAND=/bin/bash
+Dec  6 11:24:05 prod-bastion-01 sshd[4490]: CORRUPTED_LINE_TRUNCATED
+Dec  6 11:25:10 prod-bastion-01 sshd[4502]: Accepted publickey for ops_admin from 10.0.10.15 port 54200 ssh2
